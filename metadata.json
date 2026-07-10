@@ -1,0 +1,6 @@
+{
+  "name": "Legend of the Void",
+  "description": "An immersive 3D action game with custom start screens, fully remappable controls, active enemies, falling collectible potions, a 5-hit health system, and a GameOver loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
